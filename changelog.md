@@ -1,0 +1,37 @@
+# Changelog
+
+## [0.8.0] - 2024-12-23
+- Added EIP-712 token claim signing service
+- Added scheduled cron job for daily token unlock
+- Added claim REST API endpoints for withdrawal flow
+
+## [0.7.0] - 2024-11-28
+- Implemented Discord server membership verification
+- Added Discord application routing
+
+## [0.6.0] - 2024-11-12
+- Integrated Telegram bot instance
+- Implemented Telegram group membership verification
+- Added Telegram bot API routing
+
+## [0.5.0] - 2024-10-18
+- Integrated Twitter API v2 OAuth client
+- Added Twitter follow-verification routes
+
+## [0.4.0] - 2024-09-30
+- Implemented multi-step task progress tracking
+- Added task REST API routes
+
+## [0.3.0] - 2024-09-12
+- Implemented wallet signature-based authentication
+- Bootstrapped Express server with full middleware stack
+
+## [0.2.0] - 2024-08-23
+- Added MySQL connection pool (mysql2/promise)
+- Added Redis client for session management
+- Added base HTTP response utilities
+
+## [0.1.0] - 2024-07-03
+- Initialize project structure
+- Add project configuration module
+- Set up npm dependencies
