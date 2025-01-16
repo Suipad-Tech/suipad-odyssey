@@ -1,5 +1,9 @@
 # Changelog
 
+## [0.9.0] - 2025-01-16
+- Fix session expiry edge case for long-lived wallet connections
+- Resolve CORS origin mismatch for additional frontend domains
+
 ## [0.8.0] - 2024-12-23
 - Added EIP-712 token claim signing service
 - Added scheduled cron job for daily token unlock
