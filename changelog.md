@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.9.1] - 2025-01-27
+- Fix invite code lookup returning stale results under concurrent registrations
+
 ## [0.9.0] - 2025-01-16
 - Fix session expiry edge case for long-lived wallet connections
 - Resolve CORS origin mismatch for additional frontend domains
