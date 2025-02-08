@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.0] - 2025-02-08
+- Fix deadlock in concurrent claim transactions via explicit row-level locking
+- Improve task-progress query performance with composite index hints
+- Add auto-verification for Twitter-connected wallets on task check
+
 ## [0.9.1] - 2025-01-27
 - Fix invite code lookup returning stale results under concurrent registrations
 
