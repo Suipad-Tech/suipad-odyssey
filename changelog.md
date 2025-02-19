@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.0.1] - 2025-02-19
+- Fix null father_wallet_address stored when invite code is missing or invalid
+
 ## [1.0.0] - 2025-02-08
 - Fix deadlock in concurrent claim transactions via explicit row-level locking
 - Improve task-progress query performance with composite index hints
