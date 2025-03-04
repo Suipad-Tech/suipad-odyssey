@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.0] - 2025-03-04
+- Fix Telegram group ID format inconsistency causing false-negative membership checks
+- Correct token decimal precision (18 decimals) in claim amount calculation
+
 ## [1.0.1] - 2025-02-19
 - Fix null father_wallet_address stored when invite code is missing or invalid
 
