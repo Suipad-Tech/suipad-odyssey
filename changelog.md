@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.1.1] - 2025-03-18
+- Improve error handling in claimservice: log and surface rollback failures
+- Remove leftover debug console.log statements from taskservice
+
 ## [1.1.0] - 2025-03-04
 - Fix Telegram group ID format inconsistency causing false-negative membership checks
 - Correct token decimal precision (18 decimals) in claim amount calculation
