@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.2.0] - 2025-04-02
+- Fix wallet address case sensitivity in claim on-chain verification
+- Increase MySQL connection pool size to handle peak load
+
 ## [1.1.1] - 2025-03-18
 - Improve error handling in claimservice: log and surface rollback failures
 - Remove leftover debug console.log statements from taskservice
