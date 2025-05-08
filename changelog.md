@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.3.0] - 2025-05-08
+- Add claim start timestamp gate to prevent premature withdrawals
+- Clean up residual debug output across all service modules
+
 ## [1.2.1] - 2025-04-21
 - Fix Discord server verification returning wrong membership status for banned users
 
