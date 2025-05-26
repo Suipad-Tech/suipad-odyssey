@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.3.1] - 2025-05-26
+- Fix expired claim records not reverting frozen balance back to available balance
+
 ## [1.3.0] - 2025-05-08
 - Add claim start timestamp gate to prevent premature withdrawals
 - Clean up residual debug output across all service modules
