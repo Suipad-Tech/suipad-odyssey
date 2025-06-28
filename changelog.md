@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.4.1] - 2025-06-28
+- Fix nonce type coercion causing signature mismatch on certain RPC providers
+
 ## [1.4.0] - 2025-06-12
 - Refactor bot and Discord routing into separate Express sub-apps
 - Improve invite count query to use indexed wallet_address column
