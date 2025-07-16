@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.5.0] - 2025-07-16
+- Update RPC endpoint configuration for improved latency
+- Add connection timeout handling to prevent hanging DB queries
+
 ## [1.4.1] - 2025-06-28
 - Fix nonce type coercion causing signature mismatch on certain RPC providers
 
