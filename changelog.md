@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.5.1] - 2025-08-22
+- Patch Twitter API token refresh to handle 401 without crashing the process
+
 ## [1.5.0] - 2025-07-16
 - Update RPC endpoint configuration for improved latency
 - Add connection timeout handling to prevent hanging DB queries
