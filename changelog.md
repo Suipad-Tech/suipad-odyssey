@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.6.0] - 2025-09-15
+- Upgrade axios, ethers, and discord.js to latest patch versions
+- Update mysql2 to resolve CVE in older binary protocol handling
+
 ## [1.5.1] - 2025-08-22
 - Patch Twitter API token refresh to handle 401 without crashing the process
 
