@@ -1,5 +1,8 @@
 # Changelog
 
+## [1.6.1] - 2025-10-20
+- Fix confirm-claim job skipping records where claimAddress equals zero address
+
 ## [1.6.0] - 2025-09-15
 - Upgrade axios, ethers, and discord.js to latest patch versions
 - Update mysql2 to resolve CVE in older binary protocol handling
