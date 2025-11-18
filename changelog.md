@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.7.0] - 2025-11-18
+- Add graceful shutdown handler to drain in-flight DB connections on SIGTERM
+- Improve cron job logging: include wallet count and processing duration
+
 ## [1.6.1] - 2025-10-20
 - Fix confirm-claim job skipping records where claimAddress equals zero address
 
