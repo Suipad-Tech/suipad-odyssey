@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.7.1] - 2025-12-10
+- Fix task step-order validation allowing out-of-order completion under edge case
+- Minor code cleanup: remove unused imports in discord_app and twitter_app
+
 ## [1.7.0] - 2025-11-18
 - Add graceful shutdown handler to drain in-flight DB connections on SIGTERM
 - Improve cron job logging: include wallet count and processing duration
