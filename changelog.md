@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.8.0] - 2026-01-08
+- Stabilize claimjob: retry failed on-chain reads up to 3 times before skipping
+- Update project description and keywords in package.json
+- General code cleanup and comment hygiene across all modules
+
 ## [1.7.1] - 2025-12-10
 - Fix task step-order validation allowing out-of-order completion under edge case
 - Minor code cleanup: remove unused imports in discord_app and twitter_app
